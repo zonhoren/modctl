@@ -21,9 +21,7 @@
 > branch, branched off upstream's `e592314` (Dragonfly integration). `main`
 > is an untouched, Dependabot-tracked mirror of upstream and does **not**
 > carry this fix — consume the `zonhoren-patches` branch or the tags above.
-> This fork exists so that [`zonhoren/model-csi-driver`](https://github.com/zonhoren/model-csi-driver)
-> can pin it via a `go.mod` `replace` directive to mount OCI model artifacts
-> referenced purely by digest.
+> This fork exists to carry that fix until it lands upstream.
 
 Modctl is a user-friendly CLI tool for managing OCI model artifacts, which are bundled based on [Model Spec](https://github.com/modelpack/model-spec).
 It offers commands such as `build`, `pull`, `push`, and more, making it easy for users to convert their AI models into OCI artifacts.
