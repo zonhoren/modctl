@@ -16,10 +16,7 @@
 > [`zonhoren-patches`](https://github.com/zonhoren/modctl/tree/zonhoren-patches)
 > branch (commits `f77e496`, `7a55d32`; tags `v0.1.2-alpha.0-zonhoren.1`,
 > `v0.1.2-alpha.0-zonhoren.2`). Consume that branch or those tags, not
-> `main`. This fork exists so that
-> [`zonhoren/model-csi-driver`](https://github.com/zonhoren/model-csi-driver)
-> can pin it via a `go.mod` `replace` directive to mount OCI model artifacts
-> referenced purely by digest.
+> `main`. This fork exists to carry that fix until it lands upstream.
 
 Modctl is a user-friendly CLI tool for managing OCI model artifacts, which are bundled based on [Model Spec](https://github.com/modelpack/model-spec).
 It offers commands such as `build`, `pull`, `push`, and more, making it easy for users to convert their AI models into OCI artifacts.
