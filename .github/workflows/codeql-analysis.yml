@@ -16,6 +16,7 @@ permissions:
 jobs:
   analyze:
     name: Analyze
+    timeout-minutes: 15
     runs-on: ubuntu-latest
 
     permissions:

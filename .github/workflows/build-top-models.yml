@@ -37,6 +37,7 @@ env:
 jobs:
   select-models:
     name: Select Top Models
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     outputs:
       models: ${{ steps.select-models.outputs.models }}
@@ -73,6 +74,7 @@ jobs:
 
   build-modctl:
     name: Build modctl
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     env:
       PACKAGE_DIR: modctl-build-package
@@ -252,6 +254,7 @@ jobs:
   summary:
     name: Build Summary
     needs: [select-models, build-and-push-models]
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     if: always()
     steps:
