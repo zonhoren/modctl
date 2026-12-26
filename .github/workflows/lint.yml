@@ -20,6 +20,13 @@ jobs:
         with:
           fetch-depth: '0'
 
+      # The linter binary refuses packages from a newer Go than the one it was built with, so
+      # take the module's version, not the runner's default.
+      - name: Setup Go
+        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e    # v7.0.0
+        with:
+          go-version-file: go.mod
+
       - name: Install dependencies
         run: |
           sudo apt-get update
